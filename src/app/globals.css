@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: #FAF9F6;
+  --color-paper-subtle: #F3F2EE;
+  --color-surface: #FFFFFF;
+  --color-ink: #111827;
+  --color-ink-secondary: #475569;
+  --color-ink-muted: #64748B;
+  --color-hairline: #E2E8F0;
+  --color-hairline-strong: #CBD5E1;
+
+  --color-accent: #0F4C81;
+  --color-accent-soft: #EFF6FF;
+  --color-pathogenic: #DC2626;
+  --color-pathogenic-soft: #FEF2F2;
+  --color-risk: #D97706;
+  --color-risk-soft: #FFFBEB;
+  --color-vus: #64748B;
+  --color-vus-soft: #F1F5F9;
+  --color-benign: #059669;
+  --color-benign-soft: #ECFDF5;
+
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: var(--font-newsreader), "Newsreader", Georgia, serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #FAF9F6;
+    color: #111827;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #FAF9F6;
+    color: #111827;
+    font-family: var(--font-sans);
+    min-height: 100vh;
+  }
+}
+
+/* Editorial subtle grid pattern for scientific figures */
+.scientific-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
